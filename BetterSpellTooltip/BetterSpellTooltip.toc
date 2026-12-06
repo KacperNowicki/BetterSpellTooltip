@@ -5,6 +5,7 @@
 ## Version: 0.10.0
 ## DefaultState: enabled
 ## SavedVariables: BetterSpellTooltipDB
+## X-Curse-Project-ID: 1856002
 
 Locale.lua
 Text.lua
