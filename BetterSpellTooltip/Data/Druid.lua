@@ -723,7 +723,7 @@ deDE = [[
 382559	0	1	48438=Heilung nimmt im Verlauf der Zeit {1}% weniger ab
 383191	0	2	740=Bis zu +{2}% Heilung bei Zielen mit niedriger Gesundheit	774=Bis zu +{1}% Heilung bei Zielen mit niedriger Gesundheit
 383195	0	2	190984=+{1}% Schaden	194153=+{2}% Schaden
-383197	0	2
+383197	0	2	202342=Jede {1}. ruft einen Vollmond mit {2}% Effektivität herab	274283=Jede {1}. Sternschnuppe ruft ihn mit {2}% Effektivität herab
 383352	0	2
 384665	0	2	22568=+{1}% Schaden, weitere +{2}% während Tigerfuror
 384667	0	2	1822=Finishing-Moves: {1}% Chance pro Combopunkt, den nächsten kritisch zu machen, +{2}% Schaden	5221=Finishing-Moves: {1}% Chance pro Combopunkt, den nächsten kritisch zu machen, +{2}% Schaden	213764=Finishing-Moves: {1}% Chance pro Combopunkt, den nächsten kritisch zu machen, +{2}% Schaden
@@ -1266,7 +1266,7 @@ esES = [[
 382559	0	1	48438=La sanación se reduce {1}% menos con el tiempo
 383191	0	2	740=Hasta +{2}% de sanación en objetivos con poca salud	774=Hasta +{1}% de sanación en objetivos con poca salud
 383195	0	2	190984=+{1}% de daño	194153=+{2}% de daño
-383197	0	2
+383197	0	2	202342=Cada {1} veces invoca una Luna llena al {2}% de efectividad	274283=Cada {1} Estrellas fugaces la invoca al {2}% de efectividad
 383352	0	2
 384665	0	2	22568=+{1}% de daño, otro +{2}% durante Furia del tigre
 384667	0	2	1822=Remates: {1}% por punto de combo de hacer crítico el siguiente, +{2}% de daño	5221=Remates: {1}% por punto de combo de hacer crítico el siguiente, +{2}% de daño	213764=Remates: {1}% por punto de combo de hacer crítico el siguiente, +{2}% de daño
@@ -1729,7 +1729,7 @@ esMX = [[
 155580	0	2	8921=Se puede usar en Forma felina por {1} p. de energía y da {2} p. de combo
 155675	0	0	774=Se puede aplicar dos veces al mismo objetivo
 155835	0	1
-158476	0	2
+158476	0	2	1079=+{2}% de daño, da {1} p. de energía por p. de combo gastado	22568=+{2}% de daño, da {1} p. de energía por p. de combo gastado	22570=+{2}% de daño, da {1} p. de energía por p. de combo gastado	285381=+{2}% de daño, da {1} p. de energía por p. de combo gastado
 158477	0	2	33917=+{2}% de daño, genera {1} p. más de ira
 158478	0	1	774=El siguiente tras Alivio presto sana {1}% más	8936=El siguiente tras Alivio presto sana {1}% más	18562=Tu siguiente Recrecimiento o Rejuvenecimiento sana {1}% más
 158478	0	3	774=El siguiente tras Alivio presto sana {1}% más	8936=El siguiente tras Alivio presto sana {1}% más	18562=Tu siguiente Recrecimiento o Rejuvenecimiento sana {1}% más
@@ -2360,7 +2360,7 @@ frFR = [[
 382559	0	1	48438=Les soins diminuent de {1}% de moins sur la durée
 383191	0	2	740=Jusqu’à +{2}% de soins sur les cibles ayant peu de points de vie	774=Jusqu’à +{1}% de soins sur les cibles ayant peu de points de vie
 383195	0	2	190984=+{1}% de dégâts	194153=+{2}% de dégâts
-383197	0	2
+383197	0	2	202342=Toutes les {1} : invoque une Pleine lune à {2}% d’efficacité	274283=Toutes les {1} Étoiles filantes l’invoquent à {2}% d’efficacité
 383352	0	2
 384665	0	2	22568=+{1}% de dégâts, encore +{2}% pendant Fureur du tigre
 384667	0	2	1822=Coups de grâce : {1}% de chances par point de combo de rendre le prochain critique, +{2}% de dégâts	5221=Coups de grâce : {1}% de chances par point de combo de rendre le prochain critique, +{2}% de dégâts	213764=Coups de grâce : {1}% de chances par point de combo de rendre le prochain critique, +{2}% de dégâts
@@ -2906,7 +2906,7 @@ itIT = [[
 382559	0	1	48438=Le cure calano del {1}% in meno nel tempo
 383191	0	2	740=Fino a +{2}% cure sui bersagli con poca salute	774=Fino a +{1}% cure sui bersagli con poca salute
 383195	0	2	190984=+{1}% danni	194153=+{2}% danni
-383197	0	2
+383197	0	2	202342=Ogni {1}ª richiama una Luna Piena al {2}% dell'efficacia	274283=Ogni {1}ª Stella Cadente la richiama al {2}% dell'efficacia
 383352	0	2
 384665	0	2	22568=+{1}% danni, altri +{2}% durante Furia della Tigre
 384667	0	2	1822=Mosse risolutive: {1}% per punto combo di rendere il successivo critico, +{2}% danni	5221=Mosse risolutive: {1}% per punto combo di rendere il successivo critico, +{2}% danni	213764=Mosse risolutive: {1}% per punto combo di rendere il successivo critico, +{2}% danni
@@ -3454,7 +3454,7 @@ koKR = [[
 382559	0	1	48438=시간에 따른 치유량 감소 {1}% 완화
 383191	0	2	740=생명력이 낮은 대상에게 치유량 최대 +{2}%	774=생명력이 낮은 대상에게 치유량 최대 +{1}%
 383195	0	2	190984=피해 +{1}%	194153=피해 +{2}%
-383197	0	2
+383197	0	2	202342={1}번째마다 {2}% 효율로 보름달 낙하	274283={1}번째 유성마다 {2}% 효율로 낙하
 383352	0	2
 384665	0	2	22568=피해 +{1}%, 호랑이의 분노 중 추가 +{2}%
 384667	0	3	1822=마무리 일격 시 연계 점수당 {2}% 확률로 다음 시전 치명타, 피해 +{3}%	5221=마무리 일격 시 연계 점수당 {2}% 확률로 다음 시전 치명타, 피해 +{3}%	213764=마무리 일격 시 연계 점수당 {2}% 확률로 다음 시전 치명타, 피해 +{3}%
@@ -4000,7 +4000,7 @@ ptBR = [[
 382559	0	1	48438=A cura diminui {1}% menos ao longo do tempo
 383191	0	2	740=Até +{2}% de cura em alvos com pouca vida	774=Até +{1}% de cura em alvos com pouca vida
 383195	0	2	190984=+{1}% de dano	194153=+{2}% de dano
-383197	0	2
+383197	0	2	202342=A cada {1}ª, cai uma Lua Cheia com {2}% de eficácia	274283=A cada {1}ª Estrela Cadente, ela cai com {2}% de eficácia
 383352	0	2
 384665	0	2	22568=+{1}% de dano, mais +{2}% durante Fúria do Tigre
 384667	0	2	1822=Golpes finais: {1}% de chance por ponto de combo de fazer o próximo crítico, +{2}% de dano	5221=Golpes finais: {1}% de chance por ponto de combo de fazer o próximo crítico, +{2}% de dano	213764=Golpes finais: {1}% de chance por ponto de combo de fazer o próximo crítico, +{2}% de dano
@@ -4546,7 +4546,7 @@ ruRU = [[
 382559	0	1	48438=Исцеление слабеет на {1}% медленнее
 383191	0	2	740=До +{2}% исцеления целей с низким здоровьем	774=До +{1}% исцеления целей с низким здоровьем
 383195	0	2	190984=+{1}% урона	194153=+{2}% урона
-383197	0	2
+383197	0	2	202342=Каждая {1}-я применяет Полную луну с эффективностью {2}%	274283=Падающие звезды: каждая {1}-я вызывает ее с эффективностью {2}%
 383352	0	2
 384665	0	2	22568=+{1}% урона, еще +{2}% во время действия Тигриного неистовства
 384667	0	2	1822=Завершающие: {1}% за прием серии сделать следующее критическим, +{2}% урона	5221=Завершающие: {1}% за прием серии сделать следующее критическим, +{2}% урона	213764=Завершающие: {1}% за прием серии сделать следующее критическим, +{2}% урона
@@ -5091,7 +5091,7 @@ zhCN = [[
 382559	0	1	48438=治疗效果随时间衰减的幅度降低{1}%
 383191	0	2	740=对低生命值目标治疗效果最多提高{2}%	774=对低生命值目标治疗效果最多提高{1}%
 383195	0	2	190984=伤害提高{1}%	194153=伤害提高{2}%
-383197	0	2
+383197	0	2	202342=每召唤第{1}颗，会以{2}%的效果降下满月	274283=每召唤第{1}颗坠星，会以{2}%的效果降下它
 383352	0	2
 384665	0	2	22568=伤害提高{1}%，猛虎之怒期间再提高{2}%
 384667	0	2	1822=终结技每个连击点数有{1}%几率使下一次必定爆击，伤害提高{2}%	5221=终结技每个连击点数有{1}%几率使下一次必定爆击，伤害提高{2}%	213764=终结技每个连击点数有{1}%几率使下一次必定爆击，伤害提高{2}%
@@ -5637,7 +5637,7 @@ zhTW = [[
 382559	0	1	48438=治療量隨時間衰減的程度降低{1}%
 383191	0	2	740=對低生命力目標治療量最多提高{2}%	774=對低生命力目標治療量最多提高{1}%
 383195	0	2	190984=傷害提高{1}%	194153=傷害提高{2}%
-383197	0	2
+383197	0	2	202342=每第{1}次對目標施放效果強度{2}%的滿月	274283=每第{1}次流星術以{2}%效果強度召喚
 383352	0	2
 384665	0	2	22568=傷害提高{1}%，猛虎之怒期間再提高{2}%
 384667	0	2	1822=終結技每個連擊點數有{1}%機率使下一個致命一擊，傷害提高{2}%	5221=終結技每個連擊點數有{1}%機率使下一個致命一擊，傷害提高{2}%	213764=終結技每個連擊點數有{1}%機率使下一個致命一擊，傷害提高{2}%

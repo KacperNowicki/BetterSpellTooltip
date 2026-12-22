@@ -246,8 +246,11 @@ enUS = [[
 392763	0	3	188196=Next {1} casts instant, +{2}% damage	188443=Next {3} casts instant, Overload on every target
 392763	0	4	188196=Next {1} casts instant, +{2}% damage	188443=Next {3} casts instant, Overload on every target
 392763	0	5	188196=Next {1} casts instant, +{2}% damage	188443=Next {3} casts instant, Overload on every target
-392915	0	5	5394=+{5} charges if you already know it
-392916	0	5	5394=+{5} charges if you already know it
+392915	1	5
+392915	2	5
+392915	3	5	5394=+{5} charge if you already know it
+392915	5	5
+392916	0	5	5394=+{5} charge if you already know it
 393905	1	1	8004=+{1}% healing on yourself
 393905	2	1	8004=+{1}% healing on yourself
 393905	3	1	77472=+{1}% healing on yourself
@@ -723,7 +726,10 @@ deDE = [[
 392763	0	3	188196=Nächste {1} Einsätze sofort, +{2}% Schaden	188443=Nächste {1} Einsätze sofort, Elementarüberladung bei jedem Ziel
 392763	0	4	188196=Nächste {1} Einsätze sofort, +{2}% Schaden	188443=Nächste {1} Einsätze sofort, Elementarüberladung bei jedem Ziel
 392763	0	5	188196=Nächste {1} Einsätze sofort, +{2}% Schaden	188443=Nächste {1} Einsätze sofort, Elementarüberladung bei jedem Ziel
-392915	0	5	5394=+{5} Aufladungen, wenn Ihr es schon kennt
+392915	1	5
+392915	2	5
+392915	3	5	5394=+{5} Aufladungen, wenn Ihr es schon kennt
+392915	5	5
 392916	0	5	5394=+{5} Aufladungen, wenn Ihr es schon kennt
 393905	1	1	8004=+{1}% Heilung auf Euch selbst
 393905	2	1	8004=+{1}% Heilung auf Euch selbst
@@ -1200,7 +1206,10 @@ esES = [[
 392763	0	3	188196=Siguientes {1} lanzamientos instantáneos, +{2}% de daño	188443=Siguientes {1} lanzamientos instantáneos, Sobrecarga elemental en cada objetivo
 392763	0	4	188196=Siguientes {1} lanzamientos instantáneos, +{2}% de daño	188443=Siguientes {1} lanzamientos instantáneos, Sobrecarga elemental en cada objetivo
 392763	0	5	188196=Siguientes {1} lanzamientos instantáneos, +{2}% de daño	188443=Siguientes {1} lanzamientos instantáneos, Sobrecarga elemental en cada objetivo
-392915	0	5	5394=+{5} cargas si ya lo conoces
+392915	1	5
+392915	2	5
+392915	3	5	5394=+{5} cargas si ya lo conoces
+392915	5	5
 392916	0	5	5394=+{5} cargas si ya lo conoces
 393905	1	1	8004=+{1}% de sanación sobre ti
 393905	2	1	8004=+{1}% de sanación sobre ti
@@ -1677,7 +1686,10 @@ esMX = [[
 392763	0	3	188196=Próximos {1} lanzamientos: +{2}% de daño	188443=Próximos {1} lanzamientos instantáneos, Sobrecarga en cada objetivo
 392763	0	4	188196=Próximos {1} lanzamientos: +{2}% de daño	188443=Próximos {1} lanzamientos instantáneos, Sobrecarga en cada objetivo
 392763	0	5	188196=Próximos {1} lanzamientos: +{2}% de daño	188443=Próximos {1} lanzamientos instantáneos, Sobrecarga en cada objetivo
-392915	0	5	5394=+{5} cargas si ya lo conoces
+392915	1	5
+392915	2	5
+392915	3	5	5394=+{5} cargas si ya lo conoces
+392915	5	5
 392916	0	5	5394=+{5} cargas si ya lo conoces
 393905	1	1	8004=+{1}% de sanación sobre ti
 393905	2	1	8004=+{1}% de sanación sobre ti
@@ -2154,7 +2166,10 @@ frFR = [[
 392763	0	3	188196={1} prochains lancers instantanés, +{2}% de dégâts	188443={1} prochains lancers instantanés, Surcharge élémentaire sur chaque cible
 392763	0	4	188196={1} prochains lancers instantanés, +{2}% de dégâts	188443={1} prochains lancers instantanés, Surcharge élémentaire sur chaque cible
 392763	0	5	188196={1} prochains lancers instantanés, +{2}% de dégâts	188443={1} prochains lancers instantanés, Surcharge élémentaire sur chaque cible
-392915	0	5	5394=+{5} charges si vous le connaissez déjà
+392915	1	5
+392915	2	5
+392915	3	5	5394=+{5} charges si vous le connaissez déjà
+392915	5	5
 392916	0	5	5394=+{5} charges si vous le connaissez déjà
 393905	1	1	8004=+{1}% de soins sur vous-même
 393905	2	1	8004=+{1}% de soins sur vous-même
@@ -2631,7 +2646,10 @@ itIT = [[
 392763	0	3	188196=Prossimi {1} lanci istantanei, +{2}% danni	188443=Prossimi {1} lanci istantanei, Sovraccarico su ogni bersaglio
 392763	0	4	188196=Prossimi {1} lanci istantanei, +{2}% danni	188443=Prossimi {1} lanci istantanei, Sovraccarico su ogni bersaglio
 392763	0	5	188196=Prossimi {1} lanci istantanei, +{2}% danni	188443=Prossimi {1} lanci istantanei, Sovraccarico su ogni bersaglio
-392915	0	5	5394=+{5} cariche se lo conosci già
+392915	1	5
+392915	2	5
+392915	3	5	5394=+{5} cariche se lo conosci già
+392915	5	5
 392916	0	5	5394=+{5} cariche se lo conosci già
 393905	1	1	8004=+{1}% cure su te stesso
 393905	2	1	8004=+{1}% cure su te stesso
@@ -3108,8 +3126,14 @@ koKR = [[
 392763	0	3	188196=다음 {1}회 즉시 시전, 공격력 +{2}%	188443=다음 {1}회 즉시 시전, 모든 대상에 정기 과부하
 392763	0	4	188196=다음 {1}회 즉시 시전, 공격력 +{2}%	188443=다음 {1}회 즉시 시전, 모든 대상에 정기 과부하
 392763	0	5	188196=다음 {1}회 즉시 시전, 공격력 +{2}%	188443=다음 {1}회 즉시 시전, 모든 대상에 정기 과부하
-392915	0	7	5394=이미 배웠다면 충전 +{7}회
-392915	0	8	5394=이미 배웠다면 충전 +{8}회
+392915	1	7
+392915	1	8
+392915	2	7
+392915	2	8
+392915	3	7	5394=이미 배웠다면 충전 +{7}회
+392915	3	8	5394=이미 배웠다면 충전 +{8}회
+392915	5	7
+392915	5	8
 392916	0	7	5394=이미 배웠다면 충전 +{7}회
 392916	0	8	5394=이미 배웠다면 충전 +{8}회
 393905	1	1	8004=자신에게 치유량 +{1}%
@@ -3587,7 +3611,10 @@ ptBR = [[
 392763	0	3	188196=Próximos {1} lançamentos instantâneos, +{2}% de dano	188443=Próximos {1} lançamentos instantâneos, Sobrecarga em todos os alvos
 392763	0	4	188196=Próximos {1} lançamentos instantâneos, +{2}% de dano	188443=Próximos {1} lançamentos instantâneos, Sobrecarga em todos os alvos
 392763	0	5	188196=Próximos {1} lançamentos instantâneos, +{2}% de dano	188443=Próximos {1} lançamentos instantâneos, Sobrecarga em todos os alvos
-392915	0	5	5394=+{5} cargas se você já o conhece
+392915	1	5
+392915	2	5
+392915	3	5	5394=+{5} cargas se você já o conhece
+392915	5	5
 392916	0	5	5394=+{5} cargas se você já o conhece
 393905	1	1	8004=+{1}% de cura em você
 393905	2	1	8004=+{1}% de cura em você
@@ -4064,7 +4091,10 @@ ruRU = [[
 392763	0	3	188196=Следующие {1} применений мгновенны, +{2}% урона	188443=Следующие {1} применений мгновенны, Волнение стихий на каждой цели
 392763	0	4	188196=Следующие {1} применений мгновенны, +{2}% урона	188443=Следующие {1} применений мгновенны, Волнение стихий на каждой цели
 392763	0	5	188196=Следующие {1} применений мгновенны, +{2}% урона	188443=Следующие {1} применений мгновенны, Волнение стихий на каждой цели
-392915	0	5	5394=+{5} зарядов, если вы уже знаете ее
+392915	1	5
+392915	2	5
+392915	3	5	5394=+{5} зарядов, если вы уже знаете ее
+392915	5	5
 392916	0	5	5394=+{5} зарядов, если вы уже знаете ее
 393905	1	1	8004=+{1}% исцеления на вас
 393905	2	1	8004=+{1}% исцеления на вас
@@ -4541,7 +4571,10 @@ zhCN = [[
 392763	0	3	188196=下{1}次施放瞬发，伤害提高{2}%	188443=下{1}次施放瞬发，每个目标都触发元素过载
 392763	0	4	188196=下{1}次施放瞬发，伤害提高{2}%	188443=下{1}次施放瞬发，每个目标都触发元素过载
 392763	0	5	188196=下{1}次施放瞬发，伤害提高{2}%	188443=下{1}次施放瞬发，每个目标都触发元素过载
-392915	0	5	5394=如果你已习得，额外获得{5}次使用次数
+392915	1	5
+392915	2	5
+392915	3	5	5394=如果你已习得，额外获得{5}次使用次数
+392915	5	5
 392916	0	5	5394=如果你已习得，额外获得{5}次使用次数
 393905	1	1	8004=对自己的治疗效果提高{1}%
 393905	2	1	8004=对自己的治疗效果提高{1}%
@@ -5018,7 +5051,10 @@ zhTW = [[
 392763	0	3	188196=接下來{1}發變成瞬發，傷害提高{2}%	188443=接下來{1}發變成瞬發，對每個目標觸發元素超載
 392763	0	4	188196=接下來{1}發變成瞬發，傷害提高{2}%	188443=接下來{1}發變成瞬發，對每個目標觸發元素超載
 392763	0	5	188196=接下來{1}發變成瞬發，傷害提高{2}%	188443=接下來{1}發變成瞬發，對每個目標觸發元素超載
-392915	0	5	5394=若已學會，額外{5}次使用次數
+392915	1	5
+392915	2	5
+392915	3	5	5394=若已學會，額外{5}次使用次數
+392915	5	5
 392916	0	5	5394=若已學會，額外{5}次使用次數
 393905	1	1	8004=對自己的治療效果提高{1}%
 393905	2	1	8004=對自己的治療效果提高{1}%

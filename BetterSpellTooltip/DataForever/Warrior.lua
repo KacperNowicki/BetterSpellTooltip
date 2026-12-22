@@ -272,7 +272,6 @@ frFR = [[
 1289682	0	1	772=Les coups de la main droite sur la cible ont {1}% de chances d'activer Fulgurance	7384=Les coups de la main droite sur une cible affectée par Pourfendre ont {1}% de chances de l'activer
 1290261	0	3
 1310222	0	2
-1310315	0	2
 1310316	0	2
 1310317	0	0	71=Charge est utilisable dans cette posture	100=Utilisable en posture défensive
 1323963	0	1

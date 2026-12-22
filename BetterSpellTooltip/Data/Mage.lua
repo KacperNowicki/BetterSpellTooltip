@@ -440,7 +440,7 @@ deDE = [[
 210476	0	1	66=-{1} Sek. Abklingzeit	110959=-{1} Sek. Abklingzeit
 212653	0	1
 212653	0	3
-231564	0	2
+231564	0	2	44425=Pro Arkane Aufladung {1} weitere Ziele in der Nähe mit {2}% Schaden getroffen
 235219	0	0
 235313	0	3
 235313	0	4

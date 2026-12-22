@@ -35,16 +35,18 @@ local function Written(talent, class, spec)
     end
 end
 
--- WoW Forever: most talents have several ranks, and the numbers differ by rank. The text
--- of one rank is what the talent's own tooltip shows for it.
+-- A talent with several ranks (most of them in WoW Forever): the numbers differ by rank. The
+-- text of one rank is the description in the talent's own tooltip.
 local function RankText(entryID, rank)
     local data = C_TooltipInfo and C_TooltipInfo.GetTraitEntry and C_TooltipInfo.GetTraitEntry(entryID, rank)
     if issecretvalue(data) or type(data) ~= "table" or type(data.lines) ~= "table" then return end
     local parts = {}
     for _, line in ipairs(data.lines) do
-        if isText(line.leftText) then parts[#parts + 1] = line.leftText end
+        if isText(line.leftText) and isNumber(line.type) and line.type == Enum.TooltipDataLineType.SpellDescription then
+            parts[#parts + 1] = line.leftText
+        end
     end
-    if #parts > 0 then return table.concat(parts, " ") end
+    if #parts > 0 then return table.concat(parts, "\n") end
 end
 
 function T.Build()
@@ -87,18 +89,26 @@ function T.Build()
         for _, nodeID in ipairs(C_Traits.GetTreeNodes(treeID) or {}) do
             local node = C_Traits.GetNodeInfo(configID, nodeID)
             if node and node.isVisible then
-                local taken = node.activeRank > 0 and node.subTreeActive ~= false
-                    and node.activeEntry and node.activeEntry.entryID
+                local bought = node.activeRank > 0 and node.subTreeActive ~= false
+                local taken = bought and node.activeEntry and node.activeEntry.entryID
+                -- An apex talent: several talents in one place, bought one after the other. The game only
+                -- names the last one, so the points are counted off, as its talent window does.
+                local points = bought and node.type == Enum.TraitNodeType.Tiered and node.ranksPurchased
                 for _, entryID in ipairs(node.entryIDs) do
                     local entry = C_Traits.GetEntryInfo(configID, entryID)
+                    local active = taken == entryID
+                    local rank = active and node.activeEntry.rank + node.ranksIncreased or 1
+                    if points and entry then
+                        rank = math.min(points, entry.maxRanks)
+                        active, points = rank > 0, points - rank
+                    end
                     local def = entry and entry.definitionID and C_Traits.GetDefinitionInfo(entry.definitionID)
                     if def and isNumber(def.spellID) then
                         local name = addSpell(def.spellID)
                         if isText(def.overrideName) then name = def.overrideName end
                         local text = def.overrideDescription
-                        if T.forever and isNumber(entry.maxRanks) and entry.maxRanks > 1 then
-                            local rank = taken == entryID and node.activeEntry.rank or 1
-                            text = RankText(entryID, isNumber(rank) and rank > 0 and rank or 1) or text
+                        if entry.maxRanks > 1 then
+                            text = RankText(entryID, math.max(rank, 1)) or text
                         end
                         if not isText(text) then text = C_Spell.GetSpellDescription(def.spellID) end
                         if issecretvalue(text) then
@@ -110,7 +120,7 @@ function T.Build()
                         if name then
                             local icon = C_Spell.GetSpellTexture(def.spellID)
                             talents[#talents + 1] = {
-                                name = name, spell = def.spellID, active = taken == entryID,
+                                name = name, spell = def.spellID, active = active,
                                 icon = isNumber(icon) and icon or nil,
                                 text = isText(text) and T.Clean(text) or nil,
                                 replaces = addSpell(def.overriddenSpellID),
@@ -148,14 +158,14 @@ function T.Build()
     local byName, done = {}, {}
     local written = 0
     local function add(name, talent, text)
-        local key = name .. "\0" .. talent.name
-        if done[key] or name == talent.name then return end
+        local key = name .. "\0" .. talent.spell      -- not its name: an apex talent is three talents of one name
+        if done[key] then return end
         done[key] = true
         byName[name] = byName[name] or {}
         table.insert(byName[name], text)
     end
     for _, talent in ipairs(talents) do
-        if talent.replaces then
+        if talent.replaces and talent.replaces ~= talent.name then
             add(talent.replaces, talent, { text = T.L["Replaced by %s"]:format(talent.name), spell = talent.spell, icon = talent.icon, active = talent.active })
         end
         local entry, numbers = Written(talent, class, spec)
@@ -174,7 +184,10 @@ function T.Build()
         elseif talent.text then
             local present = T.Present(talent.text, names)
             for _, name in ipairs(present) do
-                local text, short = T.Note(talent.text, name, present)
+                -- A talent that names itself says nothing new. (A written note for a spell of the
+                -- talent's own name is about another spell, so those are all kept.)
+                local text, short
+                if name ~= talent.name then text, short = T.Note(talent.text, name, present) end
                 if text then
                     add(name, talent, { text = text, short = short or nil, talent = talent.name,
                         spell = talent.spell, icon = talent.icon, active = talent.active })
@@ -230,7 +243,7 @@ end)
 SLASH_BETTERSPELLTOOLTIP1 = "/betterspelltooltip"
 SlashCmdList.BETTERSPELLTOOLTIP = function()
     local s = T.stats
-    print(("BetterSpellTooltip: read %d talents; %d spells are changed by at least one."):format(s.talents, s.spells)
+    print(("|cffc4a7e7Better Spell Tooltip|r: Read %d talents; %d spells are changed by at least one."):format(s.talents, s.spells)
         .. ((s.written or 0) > 0 and (" %d talents use written notes."):format(s.written) or "")
         .. ((s.missing or 0) > 0 and (" %d talent texts were not loaded yet."):format(s.missing) or "")
         .. (T.dirty and " Waiting for combat to end to read your talents again." or ""))

@@ -281,7 +281,7 @@ enUS = [[
 1258509	0	1	19577=Also stuns nearby enemies for {1} sec
 1259003	0	4	186270={1}% chance to upgrade to Raptor Swipe
 1259017	0	2	186270=+{1}% damage	259495=+{1}% damage	1259003=+{1}% damage, +{2}% to its primary target
-1259019	0	2	186270={1}% chance to upgrade to Raptor Swipe	1259003=With Tip of the Spear, an extra Strike as One at {2}%
+1259019	0	2	186270=Chance to upgrade to Raptor Swipe is now {1}%	1259003=With Tip of the Spear, an extra Strike as One at {2}%
 1261193	0	5
 1261229	0	1	259495=Boomstick cuts its cooldown by {1} sec	1261193=Cuts Wildfire Bomb cooldown by {1} sec
 1262409	0	2	259495=Cuts Boomstick cooldown by {1} sec per enemy hit, up to {2} sec	1261193=Wildfire Bomb cuts its cooldown by {1} sec per enemy hit, up to {2} sec
@@ -633,7 +633,7 @@ deDE = [[
 1258509	0	1	19577=Betäubt auch Gegner in der Nähe für {1} Sekunden
 1259003	0	4	186270={1}% Chance, auf Raptorhieb aufgewertet zu werden
 1259017	0	2	186270=+{1}% Schaden	259495=+{1}% Schaden	1259003=+{1}% Schaden, +{2}% auf das Primärziel
-1259019	0	2	186270={1}% Chance, auf Raptorhieb aufgewertet zu werden	1259003=Mit Speerspitze ein zusätzlicher Vereinter Stoß mit {2}%
+1259019	0	2	186270=Chance, auf Raptorhieb aufgewertet zu werden, beträgt jetzt {1}%	1259003=Mit Speerspitze ein zusätzlicher Vereinter Stoß mit {2}%
 1261193	0	5
 1261229	0	1	259495=Schrotbüchse verringert die Abklingzeit um {1} Sekunden	1261193=Verringert die Abklingzeit von Lauffeuerbombe um {1} Sekunden
 1262409	0	2	259495=Verringert die Abklingzeit von Schrotbüchse um {1} Sek. pro Ziel, bis zu {2} Sekunden	1261193=Lauffeuerbombe verringert die Abklingzeit um {1} Sek. pro Ziel, bis zu {2} Sekunden
@@ -985,7 +985,7 @@ esES = [[
 1258509	0	1	19577=También aturde a enemigos cercanos durante {1} s
 1259003	0	4	186270={1}% de probabilidades de mejorar a Flagelo de raptor
 1259017	0	2	186270=+{1}% de daño	259495=+{1}% de daño	1259003=+{1}% de daño, +{2}% a su objetivo principal
-1259019	0	2	186270={1}% de probabilidades de mejorar a Flagelo de raptor	1259003=Con Punta de la lanza, un Atacar al unísono extra al {2}%
+1259019	0	2	186270=La probabilidad de mejorar a Flagelo de raptor es ahora del {1}%	1259003=Con Punta de la lanza, un Atacar al unísono extra al {2}%
 1261193	0	5
 1261229	0	1	259495=Bocarda reduce {1} s su tiempo de reutilización	1261193=Reduce {1} s el tiempo de reutilización de Bomba de fuego salvaje
 1262409	0	2	259495=Reduce {1} s el tiempo de reutilización de Bocarda por enemigo golpeado, hasta {2} s	1261193=Bomba de fuego salvaje reduce {1} s su tiempo de reutilización por enemigo golpeado, hasta {2} s
@@ -1158,7 +1158,7 @@ esMX = [[
 400456	0	7	212431=Salva lo aplica a hasta {1} objetivos	260243=También aplica Disparo explosivo a hasta {1} objetivos
 407412	0	2	19574=Disparo lacerante inflige su daño {1}% más rápido durante {2+}	217200=Inflige su daño {1}% más rápido durante {2+} tras Cólera de las bestias
 424557	0	2	34026=+{1}% de daño	217200=+{2} s de duración
-424558	0	1
+424558	0	1	34026=Cada tic de Disparo lacerante reduce {1} s su reutilización	217200=Cada tic reduce {1} s la reutilización de Matar
 430709	0	2	109304=Otorga {1} s de Supervivencia del más fuerte	264735=También activa Exaltación con {2}% de efectividad
 430712	0	2	781=En combate, encadena al objetivo más cercano y lo ralentiza {1}%
 450373	0	1
@@ -1337,7 +1337,7 @@ esMX = [[
 1258509	0	1	19577=También aturde a enemigos cercanos durante {1} s
 1259003	0	4	186270={1}% de probabilidad de mejorar a Flagelo de raptor
 1259017	0	2	186270=+{1}% de daño	259495=+{1}% de daño	1259003=+{1}% de daño, +{2}% a su objetivo principal
-1259019	0	2	186270={1}% de probabilidad de mejorar a Flagelo de raptor	1259003=Con Punta de la lanza, un Golpe en unidad extra al {2}%
+1259019	0	2	186270=La probabilidad de mejorar a Flagelo de raptor ahora es del {1}%	1259003=Con Punta de la lanza, un Golpe en unidad extra al {2}%
 1261193	0	5
 1261229	0	1	259495=Bocarda reduce {1} s su reutilización	1261193=Reduce {1} s la reutilización de Bomba de fuego salvaje
 1262409	0	2	259495=Reduce {1} s la reutilización de Bocarda por enemigo golpeado, hasta {2} s	1261193=Bomba de fuego salvaje reduce {1} s su reutilización por enemigo golpeado, hasta {2} s
@@ -1688,7 +1688,7 @@ frFR = [[
 1258509	0	1	19577=Étourdit aussi les ennemis proches pendant {1} s
 1259003	0	4	186270={1}% de chances de devenir Lacération du raptor
 1259017	0	2	186270=+{1}% de dégâts	259495=+{1}% de dégâts	1259003=+{1}% de dégâts, +{2}% sur sa cible principale
-1259019	0	2	186270={1}% de chances de devenir Lacération du raptor	1259003=Avec Pointe de la lance, une Frappe à l’unisson de plus à {2}%
+1259019	0	2	186270=Les chances de devenir Lacération du raptor passent à {1}%	1259003=Avec Pointe de la lance, une Frappe à l’unisson de plus à {2}%
 1261193	0	5
 1261229	0	1	259495=Bâton-boum réduit son temps de recharge de {1} s	1261193=Réduit le temps de recharge de Bombe de feu de brousse de {1} s
 1262409	0	2	259495=Réduit le temps de recharge de Bâton-boum de {1} s par ennemi touché, jusqu’à {2} s	1261193=Bombe de feu de brousse réduit son temps de recharge de {1} s par ennemi touché, jusqu’à {2} s
@@ -2040,7 +2040,7 @@ itIT = [[
 1258509	0	1	19577=Stordisce anche i nemici vicini per {1} s
 1259003	0	4	186270={1}% di probabilità di potenziarsi in Spazzata del Raptor
 1259017	0	2	186270=+{1}% danni	259495=+{1}% danni	1259003=+{1}% danni, +{2}% al bersaglio primario
-1259019	0	2	186270={1}% di probabilità di potenziarsi in Spazzata del Raptor	1259003=Con Punta della Lancia, un All'Unisono extra al {2}%
+1259019	0	2	186270=La probabilità di potenziarsi in Spazzata del Raptor è ora del {1}%	1259003=Con Punta della Lancia, un All'Unisono extra al {2}%
 1261193	0	5
 1261229	0	1	259495=Cannalunga riduce il suo tempo di recupero di {1} s	1261193=Riduce di {1} s il tempo di recupero di Bomba di Fuocobrado
 1262409	0	2	259495=Riduce di {1} s il tempo di recupero di Cannalunga per nemico colpito, fino a {2} s	1261193=Bomba di Fuocobrado riduce il suo tempo di recupero di {1} s per nemico colpito, fino a {2} s
@@ -2392,7 +2392,7 @@ koKR = [[
 1258509	0	1	19577=주위 적도 {1}초 동안 기절
 1259003	0	4	186270={1}% 확률로 랩터의 휩쓸기로 강화
 1259017	0	2	186270=피해 +{1}%	259495=피해 +{1}%	1259003=피해 +{1}%, 주 대상에게 +{2}%
-1259019	0	2	186270={1}% 확률로 랩터의 휩쓸기로 강화	1259003=창끝 적용 시 {2}% 효율로 한마음 한뜻으로 추가 발동
+1259019	0	2	186270=랩터의 휩쓸기로 강화될 확률이 {1}%로 증가	1259003=창끝 적용 시 {2}% 효율로 한마음 한뜻으로 추가 발동
 1261193	0	5
 1261229	0	1	259495=붐스틱 시 재사용 대기시간 {1}초 감소	1261193=야생불 폭탄 재사용 대기시간 {1}초 감소
 1262409	0	2	259495=적중한 적마다 붐스틱 재사용 대기시간 {1}초 감소, 최대 {2}초	1261193=야생불 폭탄이 적중한 적마다 재사용 대기시간 {1}초 감소, 최대 {2}초
@@ -2744,7 +2744,7 @@ ptBR = [[
 1258509	0	1	19577=Também atordoa inimigos próximos por {1} s
 1259003	0	4	186270={1}% de chance de se aprimorar para Cortada do Raptor
 1259017	0	2	186270=+{1}% de dano	259495=+{1}% de dano	1259003=+{1}% de dano, +{2}% no alvo primário
-1259019	0	2	186270={1}% de chance de se aprimorar para Cortada do Raptor	1259003=Com Ponta da Lança, um Ataque em Conjunto extra com {2}%
+1259019	0	2	186270=A chance de se aprimorar para Cortada do Raptor agora é de {1}%	1259003=Com Ponta da Lança, um Ataque em Conjunto extra com {2}%
 1261193	0	5
 1261229	0	1	259495=Cano de Atirar reduz a recarga em {1} s	1261193=Reduz a recarga de Bomba de Fogo Indômito em {1} s
 1262409	0	2	259495=Reduz a recarga de Cano de Atirar em {1} s por inimigo atingido, até {2} s	1261193=Bomba de Fogo Indômito reduz a recarga em {1} s por inimigo atingido, até {2} s
@@ -3096,7 +3096,7 @@ ruRU = [[
 1258509	0	1	19577=Также оглушает ближайших врагов на {1} сек.
 1259003	0	4	186270={1}% шанс превратиться во Взмах ящера
 1259017	0	2	186270=+{1}% урона	259495=+{1}% урона	1259003=+{1}% урона, +{2}% основной цели
-1259019	0	2	186270={1}% шанс превратиться во Взмах ящера	1259003=С Наконечником копья: еще один Синхронный удар на {2}%
+1259019	0	2	186270=Шанс превратиться во Взмах ящера теперь {1}%	1259003=С Наконечником копья: еще один Синхронный удар на {2}%
 1261193	0	5
 1261229	0	1	259495=Огнестрел сокращает время ее восстановления на {1} сек.	1261193=Сокращает время восстановления Огнебомбы на {1} сек.
 1262409	0	2	259495=Сокращает время восстановления Огнестрела на {1} сек. за врага, максимум {2} сек.	1261193=Огнебомба сокращает время ее восстановления на {1} сек. за врага, максимум {2} сек.
@@ -3448,7 +3448,7 @@ zhCN = [[
 1258509	0	1	19577=同时使附近敌人昏迷{1}秒
 1259003	0	4	186270=有{1}%几率升级为猛禽横扫
 1259017	0	2	186270=伤害提高{1}%	259495=伤害提高{1}%	1259003=伤害提高{1}%，对主要目标的伤害提高{2}%
-1259019	0	2	186270=有{1}%几率升级为猛禽横扫	1259003=有利矛之刃时，额外引发一次羁绊共狩，效果为{2}%
+1259019	0	2	186270=升级为猛禽横扫的几率提高至{1}%	1259003=有利矛之刃时，额外引发一次羁绊共狩，效果为{2}%
 1261193	0	5
 1261229	0	1	259495=爆裂火铳使其冷却时间缩短{1}秒	1261193=使野火炸弹冷却时间缩短{1}秒
 1262409	0	2	259495=每命中一个敌人，使爆裂火铳冷却时间缩短{1}秒，最多{2}秒	1261193=野火炸弹每命中一个敌人，使其冷却时间缩短{1}秒，最多{2}秒
@@ -3800,7 +3800,7 @@ zhTW = [[
 1258509	0	1	19577=同時使附近敵人昏迷{1}秒
 1259003	0	4	186270=有{1}%的機率升級成猛禽揮擊
 1259017	0	2	186270=傷害提高{1}%	259495=傷害提高{1}%	1259003=傷害提高{1}%，對主要目標傷害提高{2}%
-1259019	0	2	186270=有{1}%的機率升級成猛禽揮擊	1259003=有長矛之尖時，額外觸發一次協同出擊，效果強度{2}%
+1259019	0	2	186270=升級成猛禽揮擊的機率提高至{1}%	1259003=有長矛之尖時，額外觸發一次協同出擊，效果強度{2}%
 1261193	0	5
 1261229	0	1	259495=火槍使其冷卻時間縮短{1}秒	1261193=使野火炸彈冷卻時間縮短{1}秒
 1262409	0	2	259495=每命中一個敵人，火槍冷卻時間縮短{1}秒，最多{2}秒	1261193=野火炸彈每命中一個敵人，其冷卻時間縮短{1}秒，最多{2}秒

@@ -6,8 +6,10 @@ local _, T = ...
 
 local issecretvalue = issecretvalue or function() return false end
 
-local shown = {}    -- tooltip -> the spell our lines were added for (the talent window fills a tooltip twice)
-local waiting = {}  -- tooltip -> the spell it shows, while the key that shows the notes is not held
+-- The talent window puts several spells into one tooltip: this rank and the next, or the three
+-- talents of an apex talent. Spells of one name share their notes, which are added once.
+local shown = {}    -- tooltip -> the note lists added since the game last cleared it
+local waiting = {}  -- tooltip -> the spells it shows, while the key that shows the notes is not held
 
 -- The "Show talent notes" setting: always, never, or only while a key is held. That key is
 -- Shift, Ctrl or Alt ("Key to hold").
@@ -20,26 +22,41 @@ local function Wanted()
     return (KEYS[db.key] or IsShiftKeyDown)()
 end
 
+-- A spell that isn't in the spellbook under this ID may still be yours: it stands in for another
+-- one, which has the same name. But monsters have spells of the same names too. In WoW Forever a
+-- rank you haven't learned counts as well, and the game can't tell it from a monster's spell.
+local function MayUseName(id, base)
+    if T.forever or base ~= id then return true end
+    local known = C_SpellBook.IsSpellKnownOrInSpellBook(id)
+    return not issecretvalue(known) and known
+end
+
 local function AddNotes(tooltip, id)
     if issecretvalue(id) or type(id) ~= "number" then return end
-    if shown[tooltip] == id then return end
-    if not Wanted() then waiting[tooltip] = id return end
+    if not Wanted() then
+        local ids = waiting[tooltip] or {}
+        ids[#ids + 1] = id
+        waiting[tooltip] = ids
+        return
+    end
 
+    local base = C_Spell.GetBaseSpell(id)
+    if issecretvalue(base) or type(base) ~= "number" then base = id end
     local lists = { T.bySpell[id] }
-    if not lists[1] then        -- a spell that isn't in the spellbook under this ID (it stands in for another)
+    if not lists[1] and MayUseName(id, base) then
         local name = C_Spell.GetSpellName(id)
         lists[1] = not issecretvalue(name) and type(name) == "string" and T.byName[name] or nil
     end
-    local base = C_Spell.GetBaseSpell(id)
-    if not issecretvalue(base) and type(base) == "number" and base ~= id then
+    if base ~= id then
         local notes = T.bySpell[base]
         if notes and notes ~= lists[1] then lists[#lists + 1] = notes end
     end
-    if #lists == 0 then return end
+    if #lists == 0 or (shown[tooltip] and shown[tooltip][lists[1]]) then return end
 
     local lines = T.Lines(lists, BetterSpellTooltipDB and BetterSpellTooltipDB.untaken, id)
     if #lines == 0 then return end
-    shown[tooltip] = id
+    shown[tooltip] = shown[tooltip] or {}
+    shown[tooltip][lists[1]] = true
     tooltip:AddLine(" ")
     if lines[1].dim then
         tooltip:AddLine(T.L["Talents you have not taken"], 0.6, 0.6, 0.6)
@@ -82,10 +99,10 @@ end
 -- The key went down while a tooltip was open: its lines are added now. They stay until the
 -- tooltip closes or the game fills it again (nothing here asks the game to do that).
 local function KeyDown()
-    for tooltip, id in pairs(waiting) do
+    for tooltip, ids in pairs(waiting) do
         waiting[tooltip] = nil
         if tooltip:IsShown() then
-            AddNotes(tooltip, id)
+            for _, id in ipairs(ids) do AddNotes(tooltip, id) end
             if shown[tooltip] then tooltip:Show() end     -- makes room for the new lines
         end
     end

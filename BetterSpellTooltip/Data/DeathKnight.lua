@@ -505,7 +505,6 @@ deDE = [[
 444037	2	1	49143=+{1}% Schaden
 444037	3	1	47541=+{1}% Schaden
 444037	5	1
-444040	0	1
 444047	1	1
 444047	2	2
 444047	3	1
@@ -814,7 +813,6 @@ esES = [[
 444037	2	1	49143=+{1}% de daño
 444037	3	1	47541=+{1}% de daño
 444037	5	1
-444040	0	1
 444047	1	1
 444047	2	2
 444047	3	1
@@ -1035,7 +1033,6 @@ esMX = [[
 377590	0	2
 377592	0	1
 377629	0	1	206930=Sana {1}% de salud por objetivo golpeado con Peste de sangre
-377637	0	2
 377668	0	2	49028=Invoca {1} copia más, +{2} s de duración
 378848	0	2	47528=Interrupciones exitosas: +{1} p. de poder rúnico, -{2} s de tiempo de reutilización
 389682	0	2	49039=+{1} s de duración, -{2} s de tiempo de reutilización
@@ -1740,7 +1737,6 @@ itIT = [[
 444037	2	1	49143=+{1}% danni
 444037	3	1	47541=+{1}% danni
 444037	5	1
-444040	0	1
 444047	1	1
 444047	2	2
 444047	3	1
@@ -2468,7 +2464,6 @@ ptBR = [[
 1266818	0	2	48743=-{1} s de recarga, +{2}% de cura recebida durante sua absorção
 1266819	0	1	61999=-{1} de custo de Poder Rúnico
 1267028	0	3	46585=Abaixo de {1}% de vida, seu Carniçal cura você em {3}% da vida máxima por s
-1271974	0	3
 1279633	0	2	77513=Reflete dano de Sombra ao ser atingido, absorve até {2}% da vida máxima
 1280658	1	1	50842=Peste Sanguínea causa até +{1}% de dano por vida perdida do alvo
 1280658	2	1

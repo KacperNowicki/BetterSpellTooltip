@@ -715,7 +715,6 @@ deDE = [[
 449637	2	2	48181=Gewährt Einbruch der Nacht	196277=+{2}% Chance auf Dämonischen Kern von implodierten Wildwichteln	1250273=Wildwichtel +{1}% Schaden
 449637	3	2	48181=Gewährt Einbruch der Nacht	196277=+{2}% Chance auf Dämonischen Kern von implodierten Wildwichteln	1250273=Wildwichtel +{1}% Schaden
 449637	5	2	48181=Gewährt Einbruch der Nacht	196277=+{2}% Chance auf Dämonischen Kern von implodierten Wildwichteln	1250273=Wildwichtel +{1}% Schaden
-449638	1	1
 449638	2	1	265187=Gewährt {1} Seelensplitter mit Saftigen Seelen
 449638	3	1	265187=Gewährt {1} Seelensplitter mit Saftigen Seelen
 449638	5	1	265187=Gewährt {1} Seelensplitter mit Saftigen Seelen
@@ -1128,7 +1127,6 @@ esES = [[
 449637	2	2	48181=Otorga Ocaso	196277=+{2}% de probabilidad de Núcleo demoníaco de diablillos salvajes que implosionan	1250273=Diablillos salvajes +{1}% de daño
 449637	3	2	48181=Otorga Ocaso	196277=+{2}% de probabilidad de Núcleo demoníaco de diablillos salvajes que implosionan	1250273=Diablillos salvajes +{1}% de daño
 449637	5	2	48181=Otorga Ocaso	196277=+{2}% de probabilidad de Núcleo demoníaco de diablillos salvajes que implosionan	1250273=Diablillos salvajes +{1}% de daño
-449638	1	1
 449638	2	1	265187=Otorga {1} fragmentos de alma con almas suculentas
 449638	3	1	265187=Otorga {1} fragmentos de alma con almas suculentas
 449638	5	1	265187=Otorga {1} fragmentos de alma con almas suculentas
@@ -2370,7 +2368,6 @@ itIT = [[
 449637	2	2	48181=Fornisce Notte Fonda	196277=+{2}% probabilità di Nucleo Demoniaco dagli Imp Selvaggi che implodono	1250273=Imp Selvaggi +{1}% danni
 449637	3	2	48181=Fornisce Notte Fonda	196277=+{2}% probabilità di Nucleo Demoniaco dagli Imp Selvaggi che implodono	1250273=Imp Selvaggi +{1}% danni
 449637	5	2	48181=Fornisce Notte Fonda	196277=+{2}% probabilità di Nucleo Demoniaco dagli Imp Selvaggi che implodono	1250273=Imp Selvaggi +{1}% danni
-449638	1	1
 449638	2	1	265187=Fornisce {1} frammenti d'anima con Anime Succulente
 449638	3	1	265187=Fornisce {1} frammenti d'anima con Anime Succulente
 449638	5	1	265187=Fornisce {1} frammenti d'anima con Anime Succulente
@@ -4437,7 +4434,6 @@ zhTW = [[
 449637	2	2	48181=賦予夜暮	196277=爆炸的狂野小鬼賦予魔能之核的機率+{2}%	1250273=狂野小鬼傷害+{1}%
 449637	3	2	48181=賦予夜暮	196277=爆炸的狂野小鬼賦予魔能之核的機率+{2}%	1250273=狂野小鬼傷害+{1}%
 449637	5	2	48181=賦予夜暮	196277=爆炸的狂野小鬼賦予魔能之核的機率+{2}%	1250273=狂野小鬼傷害+{1}%
-449638	1	1
 449638	2	1	265187=賦予{1}塊含多汁的靈魂的靈魂裂片
 449638	3	1	265187=賦予{1}塊含多汁的靈魂的靈魂裂片
 449638	5	1	265187=賦予{1}塊含多汁的靈魂的靈魂裂片
@@ -4462,7 +4458,7 @@ zhTW = [[
 455449	0	1	264119=變成召喚幽暗犬；其近戰攻擊附加暗影傷害
 455450	0	3	264119=變成召喚焦炭獵犬，灼燒{2}碼內的敵人
 456951	0	2	116858=傷害+{1}%，施法時間縮短{2}秒
-458034	0	2	48181=傷害+{1}%，施法時間縮短{2}%
+458034	0	2	48181=傷害+{1}%，施法時間縮短{2}秒
 459440	0	0	172=致命一擊可賦予夜暮	980=致命一擊可賦予夜暮	108558=痛苦、腐蝕術、枯萎或痛苦動盪的致命一擊可賦予	445465=致命一擊可賦予夜暮	1259790=致命一擊可賦予夜暮
 460551	0	5	264178=消耗魔能之核會對目標施加末日	1250273=末日的持續時間縮短{5}秒
 1214442	0	4	348=週期性傷害：{1}%機率發射惡魔火焰箭，效果強度+{2}%	29722={3}%機率發射惡魔火焰箭，效果強度+{2}%	445465=週期性傷害：{1}%機率發射惡魔火焰箭，效果強度+{2}%

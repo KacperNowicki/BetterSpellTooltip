@@ -189,7 +189,7 @@ esMX = [[
 13960	0	3
 13975	0	2	1784={1}% menos de penalización de velocidad, -{2} s de tiempo de reutilización
 13976	0	2	703={1}% de probabilidad de agregar un punto de combo extra	1833={1}% de probabilidad de agregar un punto de combo extra	8676={1}% de probabilidad de agregar un punto de combo extra
-13981	0	1
+13981	0	1	1856=-{1} s de tiempo de reutilización	2094=-{1} s de tiempo de reutilización
 13983	0	1
 14057	0	1	53=+{1}% de daño	703=+{1}% de daño	8676=+{1}% de daño	399956=+{1}% de daño
 14079	0	1	8676=+{1}% de probabilidad de golpe crítico

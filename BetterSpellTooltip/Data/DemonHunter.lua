@@ -1379,7 +1379,6 @@ frFR = [[
 388107	0	2	258920=Accumule {1}% de {2} coups critiques max., explose à la fin
 388108	0	2	198793=Permet de regagner les +{1}% de chances de coup critique sur les ennemis
 388112	0	0	187827=Annule les temps de recharge de Danse des lames et de Rayon accablant	188499=Métamorphose annule son temps de recharge	198013=Métamorphose annule son temps de recharge
-388113	0	2
 388116	0	2	187827=+{1} s de durée par tranche de {2} de fureur dépensés
 388118	0	1
 389220	0	1	204021=Vous infligez +{1}% de dégâts de feu à la cible
@@ -2676,7 +2675,6 @@ ruRU = [[
 388107	0	2	258920=Копит {1}% урона до {2} критических ударов, взрывается в конце
 388108	0	2	198793=Снова дает +{1}% к вероятности критического удара против противников
 388112	0	0	187827=Мгновенно восстанавливает Танец клинков и Пронзающий взгляд	188499=Метаморфоза мгновенно восстанавливает ее	198013=Метаморфоза мгновенно восстанавливает ее
-388113	0	2
 388116	0	2	187827=+{1} сек. ко времени действия за каждые {2} ед. потраченного гнева
 388118	0	1
 389220	0	1	204021=Вы наносите цели +{1}% урона от огня

@@ -1564,7 +1564,6 @@ itIT = [[
 366155	0	6
 367226	0	2
 368412	0	4
-368838	0	2
 368847	0	2
 369089	0	1	357211={1}% di probabilità di esplodere di nuovo su un bersaglio vicino
 369297	0	2	361469={1}% di probabilità di fornire Detonazione dell'Essenza	366155={2}% di probabilità di fornire Detonazione dell'Essenza
@@ -1586,7 +1585,6 @@ itIT = [[
 370665	0	0
 370781	0	3	356995=-{2} costo in essenza per {1} lanci dopo Alito del Drago	357210=Le successive {1} Disintegrazioni e Pire costano {2} essenza in meno, si accumula {3} volte	357211=-{2} costo in essenza per {1} lanci dopo Alito del Drago
 370819	0	1	357208=I bersagli con il suo danno periodico subiscono +{1}% dai tuoi incantesimi Rossi
-370821	0	2
 370837	0	2	361469=+{1}% di danni e cure, -{2} s di tempo di lancio
 370839	0	2	357208=Poi +{1}% di rigenerazione di essenza per {2+}	359073=Poi +{1}% di rigenerazione di essenza per {2+}
 370845	0	2
@@ -1617,7 +1615,6 @@ itIT = [[
 374968	0	2
 375087	0	4
 375406	0	1	363916=Una carica in più
-375443	0	2
 375510	0	1	357208=Il danno periodico dura {1} s in più
 375517	0	1	358267=+{1} s di durata
 375520	0	1
@@ -2160,7 +2157,6 @@ ptBR = [[
 357211	0	2
 358385	0	1
 359073	0	5
-359793	0	5
 359816	0	5
 360806	0	1
 360827	0	3
@@ -2201,7 +2197,7 @@ ptBR = [[
 370781	0	3	356995=-{1} de custo de Essência em {2} lançamentos após Respiração Profunda	357210=Próximos {2} Desintegrar e Pira custam {1} a menos de Essência, acumula {3} vezes	357211=-{1} de custo de Essência em {2} lançamentos após Respiração Profunda
 370819	0	1	357208=Alvos com o dano periódico recebem +{1}% de seus feitiços Vermelhos
 370821	0	3	356995={1}% de chance por golpe de lançar Surto da Eternidade nível {2} com {3}% de potência	359073=Golpes de Desintegrar têm {1}% de chance de lançá-lo no nível {2}, {3}% de potência
-370837	0	2	361469=+{1}% de dano e cura, +{2} s de tempo de lançamento
+370837	0	2	361469=+{1}% de dano e cura, -{2} s de tempo de lançamento
 370839	0	2	357208=Depois, +{1}% de regeneração de Essência por {2+}	359073=Depois, +{1}% de regeneração de Essência por {2+}
 370845	0	2
 370867	0	3	357208=Próximos {2} feitiços Vermelhos: +{1}% de dano em {3+}	359073=Próximos {2} feitiços Azuis: +{1}% de dano em {3+}
@@ -2710,10 +2706,10 @@ ruRU = [[
 444845	0	2	355936=+{2}% периодического исцеления	357208=+{1}% периодического урона
 444849	0	2	357210=Быстрее на {1}%	358267=Быстрее на {1}% и дальше на {1}%	359816=Быстрее на {1}%
 445074	0	1	357214=Следующая атака врагов в течение {1+} промахивается	368970=Следующая атака врагов в течение {1+} промахивается
-445625	1	1	361469=Криты дают +{1}% к шансу на Взрывная сущность	362969=Криты дают +{1}% к шансу на Взрывная сущность
-445625	2	1	361469=Криты дают +{1}% к шансу на Взрывная сущность
-445625	3	1	361469=Криты дают +{1}% к шансу на Взрывная сущность
-445625	5	1	361469=Криты дают +{1}% к шансу на Взрывная сущность
+445625	1	1	361469=Криты дают еще {1} шанс на "Взрывную сущность"	362969=Криты дают еще {1} шанс на "Взрывную сущность"
+445625	2	1	361469=Криты дают еще {1} шанс на "Взрывную сущность"
+445625	3	1	361469=Криты дают еще {1} шанс на "Взрывную сущность"
+445625	5	1	361469=Криты дают еще {1} шанс на "Взрывную сущность"
 445958	0	1
 454983	0	1
 459120	0	2	396286=Повторный толчок наносит {1}% урона еще {2} раз
@@ -2805,7 +2801,6 @@ zhCN = [[
 369913	2	1	356995=引导速度加快{1}%
 369913	3	2	356995=引导速度加快{1}%	395160=施法时间缩短{2}%
 369913	5	1	356995=引导速度加快{1}%
-369939	0	0
 369990	0	1	355913=下一个活化烈焰施法时间缩短{1}%	360995=下一个活化烈焰施法时间缩短{1}%	361469=翡翠之花或青翠之拥后施法时间缩短{1}%
 370062	0	1	355913=每间隔一次施放：有{1}%的几率使一株幼苗长成新的翡翠之花
 370455	0	2	356995=下一个葬火伤害提高{1}%，最多叠加{2}次	357211=你的蓝龙伤害使伤害提高{1}%，最多叠加{2}次	359073=下一个葬火伤害提高{1}%，最多叠加{2}次	362969=下一个葬火伤害提高{1}%，最多叠加{2}次

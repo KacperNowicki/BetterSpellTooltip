@@ -1,8 +1,8 @@
 ## Interface: 120107, 16001
-## Title: BetterSpellTooltip
+## Title: Better Spell Tooltip
 ## Notes: Spell tooltips show which of your talents change that spell.
 ## Author: BetterSpellTooltip contributors
-## Version: 0.10.0
+## Version: 0.10.1
 ## DefaultState: enabled
 ## SavedVariables: BetterSpellTooltipDB
 ## X-Curse-Project-ID: 1856002

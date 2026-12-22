@@ -5,7 +5,9 @@ local _, T = ...
 
 local MAX_LENGTH = 80
 
-local function trim(s) return (s:gsub("^%s+", ""):gsub("%s+$", "")) end
+-- Letters and spaces are spelled out in this file (not %w, %l or %s): on some computers those
+-- also count a byte of a Chinese, Korean or accented character.
+local function trim(s) return (s:gsub("^[ \t]+", ""):gsub("[ \t]+$", "")) end
 
 -- "1 |4hour:hrs;" is how the game writes "1 hour" and "2 hrs". Picks the word that goes
 -- with the number (Russian has three: 1 секунда, 2 секунды, 5 секунд).
@@ -40,7 +42,7 @@ function T.Sentences(text)
     for line in text:gmatch("[^\n]+") do
         local from = 1
         while from <= #line do
-            local stop = line:find("[.!?]%s", from)
+            local stop = line:find("[.!?][ \t]", from)
             local sentence = trim(line:sub(from, stop or #line))
             if sentence ~= "" then out[#out + 1] = sentence end
             if not stop then break end
@@ -74,8 +76,10 @@ function T.Present(text, names)
     return out
 end
 
+-- Only plain letters: Chinese and Korean put no spaces between words, and Russian adds endings
+-- to the names of spells.
 local function isWordChar(text, pos)
-    return pos >= 1 and pos <= #text and text:find("^%w", pos) ~= nil
+    return pos >= 1 and pos <= #text and text:find("^[0-9A-Za-z]", pos) ~= nil
 end
 
 -- Finds the spell names (sorted longest first) mentioned in one sentence. Returns a list of
@@ -199,11 +203,16 @@ local function shortForm(sentence, name, mentions)
     if #parts > 0 then return table.concat(parts, ", ") end
 end
 
--- Cuts a text to MAX_LENGTH characters, at a word.
+-- Not the first byte of a character: a cut before it would break the character.
+local function midCharacter(text, pos) return text:find("^[\128-\191]", pos) ~= nil end
+
+-- Cuts a text to MAX_LENGTH bytes, at a word.
 local function cut(text)
     if #text <= MAX_LENGTH then return text end
-    local short = text:sub(1, MAX_LENGTH - 3)
-    return (short:match("^(.*)%s") or short):gsub("[,;:]$", "") .. "..."
+    local stop = MAX_LENGTH - 3
+    while midCharacter(text, stop + 1) do stop = stop - 1 end
+    local short = text:sub(1, stop)
+    return (short:match("^(.*) ") or short):gsub("[.,;:]+$", "") .. "..."
 end
 
 -- A long sentence that names the spell only near its end: keep the part around the name.
@@ -212,10 +221,18 @@ local function cutAround(text, name)
     local _, nameEnd = text:find(name, 1, true)
     if #text <= MAX_LENGTH or not nameEnd or nameEnd <= room then return text end
     local stop = math.min(#text, nameEnd + 30)
-    local part = text:sub(stop - room + 1, stop):gsub("^%S*%s+", "")
-    if stop < #text then part = (part:match("^(.*)%s") or part):gsub("[,;:]$", "") .. "..." end
+    while midCharacter(text, stop + 1) do stop = stop - 1 end
+    local from = stop - room + 1
+    while midCharacter(text, from) do from = from + 1 end
+    local part = text:sub(from, stop):gsub("^[^ ]* +", "")
+    if stop < #text then part = (part:match("^(.*) ") or part):gsub("[.,;:]+$", "") .. "..." end
     return "..." .. part
 end
+
+-- "And" and "or" in the languages of the game: "Moonfire and Sunfire hit twice" is not cut to
+-- "And Sunfire hit twice".
+local JOINS = {}
+for word in ("and or und oder et ou ni y e o ed"):gmatch("%S+") do JOINS[word] = true end
 
 -- What `sentence` says about the spell `name`, as short as it can honestly be made:
 -- a short form when a rule fits (then the second result is true), else the sentence itself
@@ -225,9 +242,9 @@ function T.Shorten(sentence, name, mentions)
     if short then return short, true end
     local text = sentence:gsub("[.]+$", "")
     local rest = text:sub(#name + 2)
-    if text:sub(1, #name + 1) == name .. " " and not rest:find("^and ") and not rest:find("^or ") then
+    if text:sub(1, #name + 1) == name .. " " and not JOINS[rest:match("^([a-z]+) ") or ""] then
         rest = rest:gsub("^is ", ""):gsub("^now ", "")
-        if rest:find("^%l") then return rest:sub(1, 1):upper() .. rest:sub(2) end
+        if rest:find("^[a-z]") then return rest:sub(1, 1):upper() .. rest:sub(2) end
     end
     return cutAround(text, name)
 end
@@ -270,7 +287,7 @@ local function unitAfter(text, pos)
         else
             word = text:match("^[\227-\237][\128-\191][\128-\191]", pos)      -- one Chinese or Korean character
             local two = word and text:sub(pos, pos + 5)
-            if two == "分钟" or two == "分鐘" or two == "小时" or two == "小時" then word = two end
+            if two == "分钟" or two == "分鐘" or two == "小时" or two == "小時" or two == "시간" then word = two end
         end
     end
     if word then return word, gap ~= "" and " " or "" end
@@ -345,15 +362,17 @@ function T.Lines(lists, untaken, skipSpell)
     for pass = 1, untaken and 2 or 1 do
         for _, notes in ipairs(lists) do
             for _, note in ipairs(notes) do
-                local key = note.talent or note.text
-                if note.active == (pass == 1) and note.spell ~= skipSpell and not seen[key] then
-                    seen[key] = true
+                -- One line per talent, and one for two talents of the same name that say the same.
+                local key = note.talent and note.spell or note.text
+                local line = note.text .. "\0" .. (note.talent or "")
+                if note.active == (pass == 1) and note.spell ~= skipSpell and not seen[key] and not seen[line] then
+                    seen[key], seen[line] = true, true
                     local text = note.text
                     if note.active then
                         if note.short then text = GREEN .. text .. "|r" end
                         if note.talent then text = text .. " " .. GREY .. note.talent .. "|r" end
-                    elseif note.talent then
-                        text = text .. " (" .. note.talent .. ", " .. T.L["not taken"] .. ")"
+                    else
+                        text = text .. " (" .. (note.talent and note.talent .. ", " or "") .. T.L["not taken"] .. ")"
                     end
                     if note.icon then text = ICON:format(note.icon) .. text end
                     lines[#lines + 1] = { text = text, dim = not note.active }

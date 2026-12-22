@@ -629,9 +629,7 @@ deDE = [[
 453799	2	1	2061=+{1}% Heilung, solange Woge des Lichts aktiv ist	109186=Betroffene Zauber heilen {1}% mehr, solange sie aktiv ist
 453799	3	1	391403=+{1}% Schaden
 453799	5	1	2061=+{1}% Heilung, solange Woge des Lichts aktiv ist	109186=Betroffene Zauber heilen {1}% mehr, solange sie aktiv ist
-453828	1	1
 453828	3	1	391403={1}% Chance auf Schattenhafte Erscheinungen
-453828	5	1
 453845	1	3	120517=+{2}% gewirkte Heilung für {1+}, bis zu {3} Stapel
 453845	2	3	120517=+{2}% gewirkte Heilung für {1+}, bis zu {3} Stapel
 453845	3	3	120517=+{2}% Zauberschaden für {1+}, bis zu {3} Stapel
